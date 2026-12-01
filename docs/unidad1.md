@@ -15,6 +15,15 @@ Los ejercicios de cada capítulo son los del boletín del mismo número, con el 
 |---|---|---|
 | Parte I · Lógica, conjuntos y conteo (versión 1.2, del 26/11: revisada; respecto a la 1.1 solo cambia la declaración sobre la IA) | 1 Lógica proposicional · 2 Lógica de predicados · 3 Conjuntos · 4 Conteo | [PDF](material/apuntes2627.pdf) |
 
+## Prueba de progreso
+
+La prueba de la Unidad I (27/11/2026), con sus soluciones. Detrás de las soluciones: de dónde salen los problemas y,
+para cada apartado, los problemas de los boletines que piden la misma técnica.
+
+| Prueba | Contenido | PDF |
+|---|---|---|
+| Unidad I · 27/11/2026 | Enunciados, puntuación de cada apartado y soluciones; origen de los problemas; problemas afines de los boletines | [PDF](material/u1/solucionesPruebaU1.pdf) |
+
 ## Pizarras
 
 Corregidas: cada errata de la pizarra está arreglada en el PDF; lo que se rehízo en otra clase lleva una nota que
