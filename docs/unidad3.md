@@ -1,7 +1,7 @@
 # Unidad III · Relaciones y funciones
 
 Relaciones; relaciones de equivalencia; relaciones de orden; funciones. Esta unidad se da en clase, pero no tiene
-prueba de progreso este curso.
+prueba de progreso este curso. Los boletines están en [Boletines](boletines.md).
 
 ## Notas guiadas
 
