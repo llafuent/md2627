@@ -2,3 +2,23 @@
 {% block extrahead %}
   <meta name="robots" content="noindex, nofollow">
 {% endblock %}
+{% block scripts %}
+  {{ super() }}
+  <!-- Contador de visitas GoatCounter (sin cookies ni datos personales): https://md2627.goatcounter.com -->
+  <script data-goatcounter="https://md2627.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <!-- Los PDF no ejecutan JavaScript: se cuenta el clic en su enlace (normal o con el botón central) como evento. -->
+  <script>
+    (function () {
+      function contar(e) {
+        var a = e.target.closest && e.target.closest("a[href]");
+        if (!a || !/\.pdf$/i.test(a.pathname)) return;
+        if (e.type === "auxclick" && e.button !== 1) return;
+        if (window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count({ path: a.pathname, title: (a.textContent || "").trim() || a.pathname, event: true });
+        }
+      }
+      document.addEventListener("click", contar);
+      document.addEventListener("auxclick", contar);
+    })();
+  </script>
+{% endblock %}
