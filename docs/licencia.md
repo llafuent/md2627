@@ -46,3 +46,9 @@ Cada clase, su orden, sus ejemplos y sus problemas los diseño yo. Uso Claude, u
 ayudante: para preparar borradores, componer los documentos y comprobar con programas cada número y cada tabla. Nada
 se publica sin que yo lo haya revisado y aprobado; si encuentras un error, es mío, y lo corrijo en la página de
 [Erratas](erratas.md).
+
+## Contador de visitas
+
+El sitio cuenta, con [GoatCounter](https://www.goatcounter.com/), las visitas a cada página y los clics en los enlaces
+a los PDF, para saber qué material se usa y cuándo. No usa cookies ni guarda datos personales (tampoco tu dirección
+IP): solo se ven totales, nunca quién visita qué.
