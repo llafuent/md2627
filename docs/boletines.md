@@ -20,7 +20,7 @@ básicos, práctica, examen y retos) y llevan su dificultad; la primera página 
 | 5 · Divisibilidad: buena ordenación e inducción, cociente y resto, divisibilidad, máximo común divisor, Euclides y Bézout | 4/12/2026 | [Enunciados](material/u2/boletinDivisibilidadEnunciados.pdf) · [Completo](material/u2/boletinDivisibilidad.pdf) |
 | 6 · Primos y divisores: números primos, lema de Euclides, Teorema Fundamental de la Aritmética, mínimo común múltiplo, número y suma de los divisores | 2/12/2026 | [Enunciados](material/u2/boletinPrimosEnunciados.pdf) · [Completo](material/u2/boletinPrimos.pdf) |
 | 7 · Ecuaciones diofánticas: la ecuación ax + by = c, cuándo tiene soluciones enteras, cómo son todas y cuáles sirven (enunciados) | 22/11/2026 | [Enunciados](material/u2/boletinDiofanticasEnunciados.pdf) |
-| 9 · Congruencias: restos que se suman y se multiplican, ecuaciones y sistemas de congruencias, y los teoremas de Euler, Fermat y Wilson (enunciados) | 2/12/2026 | [Enunciados](material/u2/boletinCongruenciasEnunciados.pdf) |
+| 9 · Congruencias: restos que se suman y se multiplican, ecuaciones y sistemas de congruencias, y los teoremas de Euler, Fermat y Wilson. Añade 10 (e), 18 (d) y 22 (d) | 14/12/2026 | [Enunciados](material/u2/boletinCongruenciasEnunciados.pdf) · [Completo](material/u2/boletinCongruencias.pdf) |
 
 ## Unidad III · Relaciones y funciones
 
@@ -29,3 +29,4 @@ Esta unidad se da en clase, pero no tiene prueba de progreso este curso.
 | Boletín | Versión | PDF |
 |---|---|---|
 | 8 · Relaciones de equivalencia: relaciones y sus propiedades, con un testigo para cada una que falla; relaciones de equivalencia, clases y conjunto cociente; las clases forman una partición, y toda partición da una relación de equivalencia | 4/12/2026 | [Enunciados](material/u3/boletinEquivalenciaEnunciados.pdf) · [Completo](material/u3/boletinEquivalencia.pdf) |
+| 10 · Funciones y órdenes: la matriz y el grafo de una relación; relaciones de orden, diagramas de Hasse, maximales y máximos; funciones inyectivas, sobreyectivas y biyectivas, composición e inversa; el principio del palomar (enunciados) | 14/12/2026 | [Enunciados](material/u3/boletinFuncionesEnunciados.pdf) |
