@@ -8,6 +8,7 @@ prueba de progreso este curso. Los boletines están en [Boletines](boletines.md)
 | Lección | Clases | Notas |
 |---|---|---|
 | L21–L22 · Plantear y resolver: recurrencias | 15/12 y 17/12 | [PDF](material/u4/notasGuiadasL21L22.pdf) |
+| L23 · Recurrencias lineales no homogéneas | 17/12 | [PDF](material/u4/notasGuiadasL23.pdf) |
 
 ## Pizarras
 
