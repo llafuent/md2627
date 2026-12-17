@@ -30,3 +30,11 @@ Esta unidad se da en clase, pero no tiene prueba de progreso este curso.
 |---|---|---|
 | 8 · Relaciones de equivalencia: relaciones y sus propiedades, con un testigo para cada una que falla; relaciones de equivalencia, clases y conjunto cociente; las clases forman una partición, y toda partición da una relación de equivalencia | 4/12/2026 | [Enunciados](material/u3/boletinEquivalenciaEnunciados.pdf) · [Completo](material/u3/boletinEquivalencia.pdf) |
 | 10 · Funciones y órdenes: la matriz y el grafo de una relación; relaciones de orden, diagramas de Hasse, maximales y máximos; funciones inyectivas, sobreyectivas y biyectivas, composición e inversa; el principio del palomar (enunciados) | 14/12/2026 | [Enunciados](material/u3/boletinFuncionesEnunciados.pdf) |
+
+## Unidad IV · Recurrencias
+
+Esta unidad se da en clase, pero no tiene prueba de progreso este curso.
+
+| Boletín | Versión | PDF |
+|---|---|---|
+| 11 · Recurrencias: sucesiones y recurrencias, condiciones iniciales; recurrencias lineales homogéneas con coeficientes constantes, raíces distintas y raíz doble; Fibonacci; recurrencias lineales no homogéneas: una solución particular más las de la homogénea, y qué forma probar (enunciados) | 17/12/2026 | [Enunciados](material/u4/boletinRecurrenciasEnunciados.pdf) |
