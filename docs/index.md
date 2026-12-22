@@ -11,12 +11,13 @@ apuntes y vídeos. Los avisos oficiales siguen llegando por el Campus Virtual.
 - **Lunes y martes:** teoría.
 - **Jueves:** problemas, en dos medios grupos (la misma sesión, dos veces).
 
-## Pruebas de progreso
+## Pruebas de progreso y prueba final
 
 | Prueba | Fecha | Contenido |
 |---|---|---|
 | Unidad I | viernes 27 de noviembre de 2026 | lógica, conjuntos y conteo |
 | Unidad II | martes 12 de enero de 2027, 8:30 | teoría de números |
+| Prueba final (convocatoria de febrero) | martes 2 de febrero de 2027, 16:00 | las pruebas no superadas |
 
 ## Cómo usar el material
 
