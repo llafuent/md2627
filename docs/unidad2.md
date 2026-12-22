@@ -5,6 +5,19 @@ Aritmética; ecuaciones diofánticas; congruencias.
 
 Los boletines están en [Boletines](boletines.md).
 
+## Apuntes
+
+La Parte II de los apuntes del curso: el texto de cada capítulo, con sus definiciones, teoremas, demostraciones y
+ejemplos, y detrás los ejercicios del boletín del capítulo; al final de la parte, las soluciones. Los ejercicios de
+cada capítulo son los del boletín del mismo número, con el mismo número. El capítulo 8, relaciones de equivalencia, no
+entra en la prueba de la Unidad II: está aquí porque las congruencias del capítulo 9 son una relación de equivalencia.
+Está sola, en su PDF, y dentro del volumen completo, con las mismas páginas.
+
+| Apuntes | Capítulos | PDF |
+|---|---|---|
+| Parte II · Teoría de números (versión 2.0, del 22/12) | 5 Divisibilidad · 6 Primos y divisores · 7 Ecuaciones diofánticas · 8 Relaciones de equivalencia · 9 Congruencias | [PDF](material/u2/apuntesUnidad2.pdf) |
+| Volumen completo · Partes I y II (versión 2.0, del 22/12) | 1–4 (Parte I) y 5–9 (Parte II) | [PDF](material/apuntes2627.pdf) |
+
 ## Notas guiadas
 
 | Lección | Clases | Notas |
@@ -29,8 +42,8 @@ remite a ella.
 | 10/11 | L11 (Euclides, Bézout) y L12 · primos | [PDF](material/u2/pizarra20261110.pdf) |
 | 16/11 | L12 · menor divisor, lema de Euclides, Teorema Fundamental de la Aritmética, infinitos primos | [PDF](material/u2/pizarra20261116.pdf) |
 | 17/11 | L14 · ecuaciones diofánticas: existencia, solución general, el cajero (y el núcleo de relaciones, Unidad III) | [PDF](material/u2/pizarra20261117.pdf) |
-| 19/11, práctica (grupo B2) | L12 · mínimo común múltiplo, divisores y exponentes, mcd y mcm con exponentes; L13 · número y suma de divisores, números perfectos | [PDF](material/u2/pizarra20261119B2.pdf) |
-| 19/11, práctica (grupo B4) | L12 · mínimo común múltiplo, divisores y exponentes, mcd y mcm con exponentes; L13 · número de divisores | [PDF](material/u2/pizarra20261119B4.pdf) |
+| 19/11, práctica (grupo B2) | L12 · mínimo común múltiplo, divisores y exponentes, m.c.d. y m.c.m. con exponentes; L13 · número y suma de divisores, números perfectos | [PDF](material/u2/pizarra20261119B2.pdf) |
+| 19/11, práctica (grupo B4) | L12 · mínimo común múltiplo, divisores y exponentes, m.c.d. y m.c.m. con exponentes; L13 · número de divisores | [PDF](material/u2/pizarra20261119B4.pdf) |
 | 23/11 | L15 · la letra del DNI: congruencia módulo m, ℤₘ (la pizarra empieza con una Obs. de L14 y el núcleo de relaciones, Unidad III) | [PDF](material/u2/pizarra20261123.pdf) |
 | 24/11 | L15 · sumar, multiplicar y dividir módulo m, la letra del DNI resuelta, inverso, ecuaciones en congruencias; L16 · el adivino de Sun Zi, teorema chino del resto (unicidad) | [PDF](material/u2/pizarra20261124.pdf) |
 | 30/11 | L16 · teorema chino del resto (existencia), el adivino resuelto; la baraja que vuelve, la última cifra de 3ⁿ, función de Euler, teorema de Euler y pequeño teorema de Fermat (enunciado; la Dem., en la pizarra del 1/12) | [PDF](material/u2/pizarra20261130.pdf) |

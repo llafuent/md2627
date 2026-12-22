@@ -9,11 +9,13 @@ Los boletines están en [Boletines](boletines.md). Esta unidad no tiene notas gu
 
 La Parte I de los apuntes del curso: el texto de cada capítulo, con sus definiciones, teoremas, demostraciones,
 ejemplos y figuras, y detrás los ejercicios del boletín del capítulo; al final, el repaso de la prueba y las soluciones.
-Los ejercicios de cada capítulo son los del boletín del mismo número, con el mismo número.
+Los ejercicios de cada capítulo son los del boletín del mismo número, con el mismo número. Está sola, en su PDF, y
+dentro del volumen completo, con las mismas páginas.
 
 | Apuntes | Capítulos | PDF |
 |---|---|---|
-| Parte I · Lógica, conjuntos y conteo (versión 1.2, del 26/11: revisada; respecto a la 1.1 solo cambia la declaración sobre la IA) | 1 Lógica proposicional · 2 Lógica de predicados · 3 Conjuntos · 4 Conteo | [PDF](material/apuntes2627.pdf) |
+| Volumen completo · Partes I y II (versión 2.0, del 22/12) | 1–4 (Parte I) y 5–9 (Parte II) | [PDF](material/apuntes2627.pdf) |
+| Parte I · Lógica, conjuntos y conteo (versión 2.0, del 22/12: el texto de la Parte I es el de la 1.2, salvo la forma de algunas citas y una frase de una solución) | 1 Lógica proposicional · 2 Lógica de predicados · 3 Conjuntos · 4 Conteo | [PDF](material/u1/apuntesUnidad1.pdf) |
 
 ## Prueba de progreso
 
