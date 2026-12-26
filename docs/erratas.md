@@ -17,6 +17,7 @@ Si encontráis un error en cualquier material, decidlo en clase o por el Campus 
 
 | Material | Dónde | Dice | Debe decir | Corregido |
 |---|---|---|---|---|
+| Pizarra 17/12, conjunta (también dicho) | pág. 4, Dem. del Tma. particular + homogénea, (⟸); vídeo 0:32:54–0:33:05 | c₁(pₙ₋₁ + hₙ₋₁) + g(n) = c₁pₙ₋₁ + g(n) + **hₙ₋₁** | c₁pₙ₋₁ + g(n) + **c₁hₙ₋₁**; la línea siguiente, pₙ + hₙ, está bien, porque c₁hₙ₋₁ = hₙ | en esta página (26/12); pizarra corregida, pendiente de subir |
 | Pizarra 17/12 (grupo B4) | pág. 6, 9.30 (a); también dicho, vídeo B4 1:03:14 | el pequeño teorema de Fermat: «p primo, p ∤ a ⟹ aᵖ⁻¹ ≡ 1 (mód m)» | aᵖ⁻¹ ≡ 1 **(mód p)**: el módulo es el primo p; en el enunciado no hay ninguna m | PDF corregido (pizarra corregida del 17/12, B4, pág. 6) |
 | Clase 17/12, grupo B2 (dicho) | vídeo B2 1:04:14–1:04:46; en la pizarra, pág. 6, «a, m ∈ ℕ» | «en Euler el a es positivo. Tened cuidado» | vale para todo **a ∈ ℤ** con m.c.d.(a, m) = 1, también negativo; lo escrito, con a ∈ ℕ, es verdad, pero es un caso particular | PDF corregido (pizarra corregida del 17/12, B2, pág. 6); lo dicho, en esta página (26/12) |
 | Clase 15/12 (dicho) | vídeo 0:26:47 (pág. 3) | la sucesión del contraejemplo con T₀ = 2 (2, 5, 11, 23, …): «3 por 2 elevado a n menos 1 menos 1» | **3 · 2ⁿ − 1** (da T₀ = 3 − 1 = 2); 3 · 2ⁿ⁻¹ − 1 da T₀ = 1/2 | en esta página (15/12) |
@@ -78,6 +79,11 @@ recogen por quien estudie con el vídeo.
 
 | Material | Dónde | Dice | Debe decir | Corregido |
 |---|---|---|---|---|
+| Clase 17/12, conjunta (dicho) | vídeo 0:20:32 (pág. 3) y 0:41:44 (pág. 4) | «he resuelto la de Fibonacci sin adivinar nada»; «en la de Fibonacci, menos 1 era solución» | la de **Hanói**, Tₙ = 2Tₙ₋₁ + 1, las dos veces; en Fibonacci, la constante −1 no es solución: −1 − 1 = −2 | la pizarra lo dice bien (págs. 3 y 4) |
+| Clase 17/12, conjunta (dicho) | vídeo 0:36:32 (pág. 4) | «P sub n es la solución particular de la homogénea» | de la **no homogénea** | dicho bien antes (vídeo 0:34:43); la pizarra lo dice bien (pág. 4) |
+| Clase 17/12, conjunta (dicho) | vídeo 0:43:54 (pág. 4) | en 3x + 5y = 7, «el 4, 1 es la particular» | **(4, −1)**: 3 · 4 + 5 · (−1) = 7 | dicho bien en el mismo pasaje (vídeo 0:43:48); la pizarra lo dice bien (pág. 4) |
+| Clase 17/12, conjunta (dicho) | vídeo 0:45:56 | en las primitivas, «la constante es la suma de todas las soluciones del problema homogéneo» | la constante **recorre** todas las soluciones del problema homogéneo (derivada igual a cero): a la primitiva encontrada se le suma una cualquiera de ellas, no todas a la vez | no está en la pizarra |
+| Clase 17/12, conjunta (dicho) | vídeo 1:06:33 (pág. 6) | «si g sub n es un polinomio de n multiplicado por una potencia de n» | por **sⁿ**, una exponencial: g(n) = P(n)sⁿ | dicho bien en el mismo pasaje (vídeo 1:07:21); la pizarra lo dice bien (pág. 6) |
 | Clase 17/12, grupo B2 (dicho) | vídeo B2 1:12:37, 1:12:50, 1:13:58 (pág. 8) | «el resto tiene que ser positivo», «siempre positivo» | **≥ 0**: el resto puede ser 0 (0 ≤ r < a, como en la pizarra) | en esta página (26/12) |
 | Clase 17/12, grupo B2 (dicho) | vídeo B2 0:17:26, 0:17:30 (pág. 3) | «K menor o igual que 27 entre 4» | **26/4** (27 − 4k ≥ 1 ⟺ 4k ≤ 26), como en la pizarra; también da k ≤ 6 | en esta página (26/12) |
 | Clase 17/12, grupo B2 (dicho) | vídeo B2 0:26:08 (pág. 3) | en la comprobación: «17 es menos que el 21» | **16** (14 < 16 ≤ 21, como en la pizarra) | en esta página (26/12) |
@@ -175,7 +181,8 @@ Lo dicho se entiende y las matemáticas están bien, pero escrito así sería in
 
 | Material | Dónde | Dice | Cómo se escribe | En la pizarra |
 |---|---|---|---|---|
-| Clase 15/12 (dicho) | vídeo 1:15:03 (pág. 8) | orden k: «lo que hago es k raíces… α₁r₁ⁿ + ⋯ + αₖrₖⁿ» | con k raíces **distintas**; con una raíz repetida la forma cambia ((α + βn)rⁿ con una raíz doble) | no está en la pizarra |
+| Clase 17/12, conjunta (dicho) | vídeo 1:14:43 (pág. 7) | «alfa por 2 elevado a n más beta por 2 elevado a n es alfa por 2 elevado a n» | α2ⁿ + β2ⁿ = **(α + β)2ⁿ**: una sola constante por 2ⁿ, que no basta para dos condiciones iniciales | la pizarra marca con ✗ la forma α2ⁿ + β2ⁿ (pág. 7), sin el porqué |
+| Clase 15/12 (dicho) | vídeo 1:15:03 (pág. 8) | orden k: «lo que hago es k raíces… α₁r₁ⁿ + ⋯ + αₖrₖⁿ» | con k raíces **distintas**; con una raíz repetida la forma cambia ((α + βn)rⁿ con una raíz doble) | no está en la pizarra; corregido en clase el 17/12 (vídeo 17/12, conjunta, 0:13:19–0:13:58) |
 | Clase 14/12, conjunta (dicho) | vídeo 0:44:18 (pág. 6) | como ejemplo de función biyectiva y su inversa: «la inversa del seno, el arcoseno» | el arcoseno es la inversa del seno **restringido**, sen : [−π/2, π/2] → [−1, 1]; sen : ℝ → ℝ no es inyectiva (sen 0 = sen π) ni sobreyectiva, y no tiene inversa | no está en la pizarra |
 | Clase 14/12 (dicho) | vídeo 0:21:25; también 0:19:05 (pág. 3) | «cuatro bucles, cinco flechas, nueve»; «un 1 por cada flecha o bucle» | un bucle es una flecha (la de a a a): **9 flechas, 4 de ellas bucles**, una por cada 1 de la matriz | la pizarra lo dice bien, y se dijo bien en el vídeo 0:21:04 |
 | Clase 14/12 (dicho) | vídeo 0:34:27–0:36:44 (pág. 3) | «la implicación es un preorden» | «la **implicación lógica** (⇒) es un preorden»: en este curso → es el condicional y ⇒ la implicación lógica; «implicación» sola no se usa | la pizarra escribe ⇒ |
