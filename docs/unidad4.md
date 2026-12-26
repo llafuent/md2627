@@ -18,3 +18,4 @@ remite a ella.
 | Clase | Contenido | Pizarra |
 |---|---|---|
 | 15/12 | L21–L22 · las torres de Hanói; sucesión y recurrencia, condiciones iniciales; adivinar y demostrar (2ⁿ − 1 por inducción); la escalera; recurrencia lineal homogénea y ecuación característica; raíces distintas (Fibonacci, con fórmula, en la práctica conjunta del 17/12) | [PDF](material/u4/pizarra20261215.pdf) |
+| 17/12, práctica conjunta | L22 · Fibonacci, con fórmula (Binet); L23 · recurrencias lineales no homogéneas: el truco de Lucas, solución particular + homogénea, Hanói con pesos, qué forma probar; 11.26 (Boletín 11), raíz doble | [PDF](material/u4/pizarra20261217C.pdf) |

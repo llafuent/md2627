@@ -17,7 +17,7 @@ Si encontráis un error en cualquier material, decidlo en clase o por el Campus 
 
 | Material | Dónde | Dice | Debe decir | Corregido |
 |---|---|---|---|---|
-| Pizarra 17/12, conjunta (también dicho) | pág. 4, Dem. del Tma. particular + homogénea, (⟸); vídeo 0:32:54–0:33:05 | c₁(pₙ₋₁ + hₙ₋₁) + g(n) = c₁pₙ₋₁ + g(n) + **hₙ₋₁** | c₁pₙ₋₁ + g(n) + **c₁hₙ₋₁**; la línea siguiente, pₙ + hₙ, está bien, porque c₁hₙ₋₁ = hₙ | en esta página (26/12); pizarra corregida, pendiente de subir |
+| Pizarra 17/12, conjunta (también dicho) | pág. 4, Dem. del Tma. particular + homogénea, (⟸); vídeo 0:32:54–0:33:05 | c₁(pₙ₋₁ + hₙ₋₁) + g(n) = c₁pₙ₋₁ + g(n) + **hₙ₋₁** | c₁pₙ₋₁ + g(n) + **c₁hₙ₋₁**; la línea siguiente, pₙ + hₙ, está bien, porque c₁hₙ₋₁ = hₙ | PDF corregido (pizarra corregida del 17/12, conjunta, pág. 4) |
 | Pizarra 17/12 (grupo B4) | pág. 6, 9.30 (a); también dicho, vídeo B4 1:03:14 | el pequeño teorema de Fermat: «p primo, p ∤ a ⟹ aᵖ⁻¹ ≡ 1 (mód m)» | aᵖ⁻¹ ≡ 1 **(mód p)**: el módulo es el primo p; en el enunciado no hay ninguna m | PDF corregido (pizarra corregida del 17/12, B4, pág. 6) |
 | Clase 17/12, grupo B2 (dicho) | vídeo B2 1:04:14–1:04:46; en la pizarra, pág. 6, «a, m ∈ ℕ» | «en Euler el a es positivo. Tened cuidado» | vale para todo **a ∈ ℤ** con m.c.d.(a, m) = 1, también negativo; lo escrito, con a ∈ ℕ, es verdad, pero es un caso particular | PDF corregido (pizarra corregida del 17/12, B2, pág. 6); lo dicho, en esta página (26/12) |
 | Clase 15/12 (dicho) | vídeo 0:26:47 (pág. 3) | la sucesión del contraejemplo con T₀ = 2 (2, 5, 11, 23, …): «3 por 2 elevado a n menos 1 menos 1» | **3 · 2ⁿ − 1** (da T₀ = 3 − 1 = 2); 3 · 2ⁿ⁻¹ − 1 da T₀ = 1/2 | en esta página (15/12) |
