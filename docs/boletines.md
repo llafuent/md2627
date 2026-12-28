@@ -21,6 +21,7 @@ básicos, práctica, examen y retos) y llevan su dificultad; la primera página 
 | 6 · Primos y divisores: números primos, lema de Euclides, Teorema Fundamental de la Aritmética, mínimo común múltiplo, número y suma de los divisores | 22/12/2026 | [Enunciados](material/u2/boletinPrimosEnunciados.pdf) · [Completo](material/u2/boletinPrimos.pdf) |
 | 7 · Ecuaciones diofánticas: la ecuación ax + by = c, cuándo tiene soluciones enteras, cómo son todas y cuáles sirven | 22/12/2026 | [Enunciados](material/u2/boletinDiofanticasEnunciados.pdf) · [Completo](material/u2/boletinDiofanticas.pdf) |
 | 9 · Congruencias: restos que se suman y se multiplican, ecuaciones y sistemas de congruencias, y los teoremas de Euler, Fermat y Wilson. Añade 10 (e), 18 (d) y 22 (d) | 22/12/2026 | [Enunciados](material/u2/boletinCongruenciasEnunciados.pdf) · [Completo](material/u2/boletinCongruencias.pdf) |
+| Repaso U-II · Simulacros de examen: tres exámenes completos de la Unidad II, para preparar la prueba del 12/1 (90 minutos, sin calculadora), con soluciones | 28/12/2026 | [PDF](material/u2/boletinRepaso2.pdf) |
 
 Los Boletines 5 a 9 se revisaron el 22/12, junto con los capítulos de los apuntes: la redacción es más clara, los
 problemas son los mismos, con el mismo número, y en ninguno cambia lo que se pide.
