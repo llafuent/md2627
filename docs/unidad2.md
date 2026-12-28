@@ -15,8 +15,8 @@ Está sola, en su PDF, y dentro del volumen completo, con las mismas páginas.
 
 | Apuntes | Capítulos | PDF |
 |---|---|---|
-| Parte II · Teoría de números (versión 2.0, del 22/12) | 5 Divisibilidad · 6 Primos y divisores · 7 Ecuaciones diofánticas · 8 Relaciones de equivalencia · 9 Congruencias | [PDF](material/u2/apuntesUnidad2.pdf) |
-| Volumen completo · Partes I y II (versión 2.0, del 22/12) | 1–4 (Parte I) y 5–9 (Parte II) | [PDF](material/apuntes2627.pdf) |
+| Parte II · Teoría de números (versión 2.1, del 28/12: añade el repaso) | 5 Divisibilidad · 6 Primos y divisores · 7 Ecuaciones diofánticas · 8 Relaciones de equivalencia · 9 Congruencias · Repaso de la Unidad II, con tres simulacros de examen | [PDF](material/u2/apuntesUnidad2.pdf) |
+| Volumen completo · Partes I y II (versión 2.1, del 28/12) | 1–4 (Parte I) y 5–9 (Parte II) | [PDF](material/apuntes2627.pdf) |
 
 ## Notas guiadas
 

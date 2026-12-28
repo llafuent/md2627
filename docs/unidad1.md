@@ -14,8 +14,8 @@ dentro del volumen completo, con las mismas páginas.
 
 | Apuntes | Capítulos | PDF |
 |---|---|---|
-| Parte I · Lógica, conjuntos y conteo (versión 2.0, del 22/12: el texto de la Parte I es el de la 1.2, salvo la forma de algunas citas y una frase de una solución) | 1 Lógica proposicional · 2 Lógica de predicados · 3 Conjuntos · 4 Conteo | [PDF](material/u1/apuntesUnidad1.pdf) |
-| Volumen completo · Partes I y II (versión 2.0, del 22/12) | 1–4 (Parte I) y 5–9 (Parte II) | [PDF](material/apuntes2627.pdf) |
+| Parte I · Lógica, conjuntos y conteo (versión 2.1, del 28/12: el texto de la Parte I es el de la 1.2, salvo la forma de algunas citas y una frase de una solución) | 1 Lógica proposicional · 2 Lógica de predicados · 3 Conjuntos · 4 Conteo | [PDF](material/u1/apuntesUnidad1.pdf) |
+| Volumen completo · Partes I y II (versión 2.1, del 28/12) | 1–4 (Parte I) y 5–9 (Parte II) | [PDF](material/apuntes2627.pdf) |
 
 ## Prueba de progreso
 
